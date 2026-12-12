@@ -1,5 +1,11 @@
 # Lumen Labyrinth — The Sunken Star Garden
 
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/idhrafi70-lang/lumen-labyrinth-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/idhrafi70-lang/lumen-labyrinth-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
+Entered in the [make.fun best maze game bounty](https://make.fun/bounty/best-maze-game-20261212-1200).
+
 A moonlit maze game for the desktop browser. You are the lantern keeper of a
 sunken star garden: three **star seeds** are hidden at the far dead ends of
 the labyrinth, and only with all three does the golden **exit portal** unlock.
